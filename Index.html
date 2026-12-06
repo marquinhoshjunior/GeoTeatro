@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Encontre teatros e descubra espetáculos perto de você.">
+    <title>GeoTeatro — Cultura perto de você</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">Geo<span>Teatro</span></a>
+
+        <nav>
+            <a href="#explorar">Explorar</a>
+            <a href="#sobre">Sobre</a>
+        </nav>
+
+        <button
+    id="theme-toggle"
+    class="theme-toggle"
+    type="button"
+    aria-label="Ativar modo escuro"
+    aria-pressed="false"
+>
+    ☾
+</button>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="eyebrow">GEOTEATRO</p>
+
+            <h1>Teatro na sua cidade.</h1>
+
+            <p class="description">
+                Use o mapa para encontrar espaços culturais
+                e acompanhar o que acontece por perto.
+            </p>
+
+            <button id="location-button" class="location-button">
+                <span>⌖</span> Encontrar teatros próximos
+            </button>
+
+            <p id="location-status" class="status" aria-live="polite">
+                Localização opcional. Ela serve apenas para centralizar o mapa e não é guardada.
+            </p>
+        </section>
+
+        <section id="explorar" class="explore">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">DESCUBRA</p>
+                    <h2>Explore sua região</h2>
+                </div>
+            </div>
+
+            <div class="map-tools">
+                <button id="area-theaters-button" class="area-theaters-button" type="button">Mostrar teatros nesta área</button>
+                <p id="map-status" class="map-status" aria-live="polite">Aproxime o mapa até uma cidade e escolha a área para ver os teatros.</p>
+            </div>
+            <div id="map" class="map" role="application" aria-label="Mapa do Brasil para explorar teatros"></div>
+            <p class="map-caption">A localização filtra teatros em até 8 km. A busca por área mostra somente teatros cadastrados no OpenStreetMap.</p>
+        </section>
+
+        <section id="sobre" class="about">
+            <h2>Sobre o GeoTeatro</h2>
+            <p>
+                Uma plataforma para aproximar pessoas
+                dos espaços culturais e do teatro brasileiro.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>GeoTeatro © 2026 · Cultura perto de você.</p>
+        <nav class="footer-links" aria-label="Links institucionais">
+            <a href="privacidade.html">Privacidade</a>
+            <a href="termos.html">Termos de uso</a>
+        </nav>
+    </footer>
+
+</body>
+</html>
